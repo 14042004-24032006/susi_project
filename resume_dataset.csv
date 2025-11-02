@@ -1,0 +1,101 @@
+ID,Name,Education,Experience (Years),Skills,Job Role
+1,Candidate_1,BBA,0,"Java, Spring Boot, Microservices, REST API",ML Engineer
+2,Candidate_2,BA,8,"Graphic Design, Photoshop, Illustrator, Creativity",Web Developer
+3,Candidate_3,MBA,6,"AWS, Docker, Jenkins, Kubernetes, CI/CD",Content Writer
+4,Candidate_4,BA,8,"Communication, Sales, Marketing, Negotiation",DevOps Engineer
+5,Candidate_5,BA,7,"SQL, Power BI, Data Analysis, Excel",Software Engineer
+6,Candidate_6,MCA,0,"Python, Machine Learning, Deep Learning, TensorFlow",DevOps Engineer
+7,Candidate_7,MBA,7,"Python, Machine Learning, Deep Learning, TensorFlow",Software Engineer
+8,Candidate_8,MBA,7,"C++, Data Structures, Algorithms, Competitive Programming",Database Administrator
+9,Candidate_9,MBA,2,"Java, Spring Boot, Microservices, REST API",DevOps Engineer
+10,Candidate_10,BA,0,"SQL, Power BI, Data Analysis, Excel",Customer Support
+11,Candidate_11,BBA,7,"Graphic Design, Photoshop, Illustrator, Creativity",Customer Support
+12,Candidate_12,MBA,2,"Finance, Accounting, Budgeting, MS Excel",Sales Executive
+13,Candidate_13,B.Sc,2,"AWS, Docker, Jenkins, Kubernetes, CI/CD",Web Developer
+14,Candidate_14,BA,0,"Communication, Sales, Marketing, Negotiation",Software Engineer
+15,Candidate_15,MCA,4,"React, JavaScript, HTML, CSS, Node.js",Software Engineer
+16,Candidate_16,BBA,9,"Communication, Sales, Marketing, Negotiation",Graphic Designer
+17,Candidate_17,B.Sc,6,"Human Resources, Recruitment, Payroll, Onboarding",HR Manager
+18,Candidate_18,B.Sc,9,"Customer Service, CRM, Relationship Management",Web Developer
+19,Candidate_19,MCA,8,"Human Resources, Recruitment, Payroll, Onboarding",ML Engineer
+20,Candidate_20,BBA,6,"Python, Machine Learning, Deep Learning, TensorFlow",Sales Executive
+21,Candidate_21,BA,8,"AWS, Docker, Jenkins, Kubernetes, CI/CD",ML Engineer
+22,Candidate_22,B.Tech,7,"Customer Service, CRM, Relationship Management",ML Engineer
+23,Candidate_23,BBA,1,"SQL, Power BI, Data Analysis, Excel",ML Engineer
+24,Candidate_24,MCA,0,"React, JavaScript, HTML, CSS, Node.js",Web Developer
+25,Candidate_25,B.Sc,6,"Java, Spring Boot, Microservices, REST API",ML Engineer
+26,Candidate_26,BA,6,"AWS, Docker, Jenkins, Kubernetes, CI/CD",Customer Support
+27,Candidate_27,BBA,7,"AWS, Docker, Jenkins, Kubernetes, CI/CD",HR Manager
+28,Candidate_28,B.Tech,4,"Human Resources, Recruitment, Payroll, Onboarding",HR Manager
+29,Candidate_29,B.Tech,2,"Python, Machine Learning, Deep Learning, TensorFlow",Data Scientist
+30,Candidate_30,MBA,7,"Content Writing, SEO, Blogging, Copywriting",Database Administrator
+31,Candidate_31,MBA,5,"Graphic Design, Photoshop, Illustrator, Creativity",Software Engineer
+32,Candidate_32,MCA,2,"Human Resources, Recruitment, Payroll, Onboarding",Graphic Designer
+33,Candidate_33,BBA,0,"AWS, Docker, Jenkins, Kubernetes, CI/CD",Software Engineer
+34,Candidate_34,BBA,2,"C++, Data Structures, Algorithms, Competitive Programming",Database Administrator
+35,Candidate_35,B.Sc,4,"React, JavaScript, HTML, CSS, Node.js",Graphic Designer
+36,Candidate_36,B.Sc,2,"Graphic Design, Photoshop, Illustrator, Creativity",Web Developer
+37,Candidate_37,B.Sc,0,"Human Resources, Recruitment, Payroll, Onboarding",DevOps Engineer
+38,Candidate_38,MBA,4,"React, JavaScript, HTML, CSS, Node.js",Web Developer
+39,Candidate_39,BBA,9,"C++, Data Structures, Algorithms, Competitive Programming",Software Engineer
+40,Candidate_40,BBA,6,"Finance, Accounting, Budgeting, MS Excel",Software Engineer
+41,Candidate_41,B.Tech,6,"C++, Data Structures, Algorithms, Competitive Programming",Graphic Designer
+42,Candidate_42,MBA,8,"C++, Data Structures, Algorithms, Competitive Programming",Graphic Designer
+43,Candidate_43,BA,9,"React, JavaScript, HTML, CSS, Node.js",Database Administrator
+44,Candidate_44,MBA,9,"Communication, Sales, Marketing, Negotiation",ML Engineer
+45,Candidate_45,BA,2,"React, JavaScript, HTML, CSS, Node.js",Web Developer
+46,Candidate_46,B.Tech,6,"Content Writing, SEO, Blogging, Copywriting",Graphic Designer
+47,Candidate_47,MCA,0,"Python, Machine Learning, Deep Learning, TensorFlow",Content Writer
+48,Candidate_48,BBA,3,"Customer Service, CRM, Relationship Management",Database Administrator
+49,Candidate_49,B.Tech,3,"Communication, Sales, Marketing, Negotiation",Customer Support
+50,Candidate_50,BBA,4,"Java, Spring Boot, Microservices, REST API",Software Engineer
+51,Candidate_51,B.Sc,6,"Customer Service, CRM, Relationship Management",Database Administrator
+52,Candidate_52,MCA,6,"Python, Machine Learning, Deep Learning, TensorFlow",Web Developer
+53,Candidate_53,MCA,3,"Human Resources, Recruitment, Payroll, Onboarding",Graphic Designer
+54,Candidate_54,B.Tech,6,"Graphic Design, Photoshop, Illustrator, Creativity",Software Engineer
+55,Candidate_55,MCA,2,"Content Writing, SEO, Blogging, Copywriting",DevOps Engineer
+56,Candidate_56,BA,5,"Content Writing, SEO, Blogging, Copywriting",Database Administrator
+57,Candidate_57,MCA,1,"Java, Spring Boot, Microservices, REST API",Sales Executive
+58,Candidate_58,BBA,9,"Communication, Sales, Marketing, Negotiation",Software Engineer
+59,Candidate_59,BBA,8,"Finance, Accounting, Budgeting, MS Excel",Web Developer
+60,Candidate_60,BBA,4,"C++, Data Structures, Algorithms, Competitive Programming",Data Scientist
+61,Candidate_61,BBA,5,"Communication, Sales, Marketing, Negotiation",Content Writer
+62,Candidate_62,BA,3,"Graphic Design, Photoshop, Illustrator, Creativity",Financial Analyst
+63,Candidate_63,MBA,9,"Finance, Accounting, Budgeting, MS Excel",ML Engineer
+64,Candidate_64,B.Sc,6,"Content Writing, SEO, Blogging, Copywriting",Financial Analyst
+65,Candidate_65,B.Tech,8,"React, JavaScript, HTML, CSS, Node.js",Web Developer
+66,Candidate_66,BBA,6,"Graphic Design, Photoshop, Illustrator, Creativity",Customer Support
+67,Candidate_67,MCA,0,"Python, Machine Learning, Deep Learning, TensorFlow",Customer Support
+68,Candidate_68,BBA,0,"Java, Spring Boot, Microservices, REST API",Data Scientist
+69,Candidate_69,MCA,8,"Python, Machine Learning, Deep Learning, TensorFlow",ML Engineer
+70,Candidate_70,B.Sc,8,"Graphic Design, Photoshop, Illustrator, Creativity",Sales Executive
+71,Candidate_71,B.Sc,3,"SQL, Power BI, Data Analysis, Excel",Data Scientist
+72,Candidate_72,B.Sc,8,"SQL, Power BI, Data Analysis, Excel",HR Manager
+73,Candidate_73,MCA,2,"Human Resources, Recruitment, Payroll, Onboarding",Financial Analyst
+74,Candidate_74,BBA,6,"Communication, Sales, Marketing, Negotiation",Data Scientist
+75,Candidate_75,B.Sc,5,"Content Writing, SEO, Blogging, Copywriting",Financial Analyst
+76,Candidate_76,BA,7,"Content Writing, SEO, Blogging, Copywriting",Software Engineer
+77,Candidate_77,MCA,8,"C++, Data Structures, Algorithms, Competitive Programming",Customer Support
+78,Candidate_78,MCA,4,"C++, Data Structures, Algorithms, Competitive Programming",Software Engineer
+79,Candidate_79,BBA,0,"C++, Data Structures, Algorithms, Competitive Programming",Content Writer
+80,Candidate_80,MCA,2,"React, JavaScript, HTML, CSS, Node.js",HR Manager
+81,Candidate_81,MCA,9,"Customer Service, CRM, Relationship Management",ML Engineer
+82,Candidate_82,B.Sc,7,"AWS, Docker, Jenkins, Kubernetes, CI/CD",Sales Executive
+83,Candidate_83,BBA,5,"Customer Service, CRM, Relationship Management",Financial Analyst
+84,Candidate_84,B.Sc,7,"Python, Machine Learning, Deep Learning, TensorFlow",Sales Executive
+85,Candidate_85,B.Sc,8,"Customer Service, CRM, Relationship Management",Financial Analyst
+86,Candidate_86,BBA,3,"React, JavaScript, HTML, CSS, Node.js",Web Developer
+87,Candidate_87,B.Tech,0,"Human Resources, Recruitment, Payroll, Onboarding",Data Scientist
+88,Candidate_88,B.Sc,0,"Python, Machine Learning, Deep Learning, TensorFlow",Content Writer
+89,Candidate_89,BA,9,"Customer Service, CRM, Relationship Management",Customer Support
+90,Candidate_90,BA,3,"React, JavaScript, HTML, CSS, Node.js",Graphic Designer
+91,Candidate_91,MCA,6,"AWS, Docker, Jenkins, Kubernetes, CI/CD",Financial Analyst
+92,Candidate_92,BA,1,"Customer Service, CRM, Relationship Management",Sales Executive
+93,Candidate_93,MCA,2,"React, JavaScript, HTML, CSS, Node.js",Content Writer
+94,Candidate_94,B.Tech,0,"C++, Data Structures, Algorithms, Competitive Programming",DevOps Engineer
+95,Candidate_95,BBA,4,"Content Writing, SEO, Blogging, Copywriting",DevOps Engineer
+96,Candidate_96,BBA,0,"C++, Data Structures, Algorithms, Competitive Programming",Software Engineer
+97,Candidate_97,BBA,7,"Content Writing, SEO, Blogging, Copywriting",Customer Support
+98,Candidate_98,BA,0,"Java, Spring Boot, Microservices, REST API",Graphic Designer
+99,Candidate_99,B.Tech,0,"Java, Spring Boot, Microservices, REST API",Web Developer
+100,Candidate_100,BA,1,"Java, Spring Boot, Microservices, REST API",Sales Executive
